@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.SQLTransformer","timestamp":1797758004395,"sparkVersion":"4.2.1","uid":"SQLTransformer_2dfe7dbd9ba1","paramMap":{"statement":"SELECT *, concat(filtered, bigrams) AS terms FROM __THIS__"},"defaultParamMap":{}}
